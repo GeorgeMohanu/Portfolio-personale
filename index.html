@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Personale</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Su di me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Progetti</a></li>
+          <li><a href="#contact">Contatti</a></li>
+        </ul>
+
+        <button id="theme-toggle">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <h1>Ciao, sono <span>Mohanu George Ricardo</span></h1>
+          <h2 id="typing-text">Aspiring Web Developer</h2>
+          <p>
+            Sto costruendo il mio percorso nel mondo dello sviluppo web, creando
+            progetti moderni, studiando tecnologie front-end e migliorando ogni
+            giorno le mie competenze. In fase di formazione per apprendere e
+            crescere anche nel back-end e Python.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">Guarda i progetti</a>
+            <a href="#contact" class="btn secondary-btn">Contattami</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-box">
+            <!-- Sostituisci il file con la tua foto -->
+            <img src="../io x info.png" alt="Foto profilo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2 class="section-title">Su di me</h2>
+        <div class="about-container">
+          <div class="about-card">
+            <i class="fa-solid fa-user"></i>
+            <h3>Chi sono</h3>
+            <p>
+              Sono uno studente appassionato di programmazione e sviluppo web.
+              Mi piace imparare nuove tecnologie e trasformare le idee in
+              progetti concreti.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Percorso</h3>
+            <p>
+              Sto costruendo basi solide in HTML, CSS, JavaScript e altre
+              tecnologie, con l'obiettivo di creare un portfolio forte e
+              professionale.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>Obiettivi</h3>
+            <p>
+              Voglio crescere come sviluppatore, realizzare progetti reali,
+              migliorare il design delle interfacce e trovare opportunità nel
+              mondo web.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Passioni</h3>
+            <p>
+              Amo la tecnologia, l'apprendimento continuo e la creazione di siti
+              che siano belli, chiari e funzionali.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 class="section-title">Le mie skills</h2>
+
+        <div class="skills-container">
+          <div class="skill">
+            <div class="skill-info">
+              <span>HTML</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill html"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span>CSS</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill css"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span>JavaScript</span>
+              <span>65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill js"></div>
+            </div>
+
+
+          </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span>React</span>
+              <span>65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill react"></div>
+            </div>
+          </div>
+
+          
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2 class="section-title">I miei progetti</h2>
+
+        <div class="projects-container">
+          <div class="project-card">
+            <div class="project-image">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>Portfolio Website</h3>
+            <p>
+              Il mio sito portfolio personale, progettato per presentare il mio
+              percorso, le competenze e i progetti.
+            </p>
+            <a href="#" class="project-link">Scopri di più</a>
+          </div>
+
+          
+
+          <div class="project-card">
+            <div class="project-image">
+              <i class="fa-solid fa-folder-open"></i>
+            </div>
+            <h3>Progetto Futuro</h3>
+            <p>
+              Spazio pronto per uno dei tuoi prossimi lavori. Potrai inserire
+              qui descrizione, stack e link GitHub.
+            </p>
+            <a href="#" class="project-link">Scopri di più</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contattami</h2>
+
+        <div class="contact-container">
+          <div class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email
+            </h3>
+            <p>georgemohanu@gmail.com
+                
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Posizione</h3>
+            <p>Italia, Villar Focchiardo (10050)</p>
+          </div>
+
+          <div class="contact-card">
+            <i class="fa-solid fa-briefcase"></i>
+            <h3>Disponibilità</h3>
+            <p>Aperto a collaborazioni e nuovi progetti</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Seguimi sui social</p>
+      <div class="social-links">
+        <a href="https://github.com/GeorgeMohanu" target="_blank">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/george-mohanu-7a146b277/" target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://instagram.com/GeorgeMohanu" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+
+        <a href="https://facebook.com/GeorgeMohanu" target="_blank">
+          <i class="fa-brands fa-facebook"></i>
+          <span>Facebook</span>
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
